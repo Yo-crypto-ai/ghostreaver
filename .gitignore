@@ -1,1 +1,11 @@
 /target
+
+# Secrets — never commit real keys
+config/wallet.yaml
+config/endpoint.yaml
+
+# macOS
+.DS_Store
+
+# JetBrains IDE
+.idea/
