@@ -241,7 +241,7 @@ Contributions are welcome! Please follow these steps:
 4. Push to your branch (`git push origin feature/your-feature`).
 5. Open a pull request with a clear description of your changes.
 
-Ensure your code follows PEP 8 style guidelines and includes appropriate tests.
+Ensure your code is formatted with `cargo fmt` and passes `cargo clippy -- -D warnings`.
 
 * * *
 
